@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake Call Detection System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="server-status">✅ Server: Localhost:5000</div>
+  
+  <div class="container">
+    <h1>📞 Fake Call Detection System</h1>
+    <p>Enter a phone number to check if it's fake, safe, or invalid. No database required!</p>
+    
+    <div class="input-group">
+      <input type="text" id="phoneNumber" placeholder="Enter phone number (e.g., +1234567890)" maxlength="20">
+    </div>
+    
+    <button onclick="checkNumber()">🔍 Check Number</button>
+
+    <div id="result">Enter a number above to check</div>
+
+    <div class="examples">
+      <h3>💡 How it works:</h3>
+      <ul>
+        <li><strong>✅ Safe:</strong> Valid 10+ digit number not in fake list</li>
+        <li><strong>⚠️ Fake:</strong> Number reported as spam/fake</li>
+        <li><strong>❌ Invalid:</strong> Wrong format or too short</li>
+        <li><strong>🚩 Report:</strong> Click report button to add numbers to fake list</li>
+      </ul>
+    </div>
+  </div>
+
+  <audio id="alertSound" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
