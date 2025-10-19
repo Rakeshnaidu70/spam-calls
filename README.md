@@ -15,4 +15,5 @@ A web application that detects fake/spam phone numbers with real-time validation
 
 2. **Install dependencies:**
    ```bash
+
    npm install
